@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student Placement Database</h2>
+
+<div class="form-container">
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="dept" placeholder="Department">
+    <input type="text" id="company" placeholder="Company">
+    <input type="number" id="salary" placeholder="Salary">
+    <button id="addUpdateBtn">Add / Update Student</button>
+    <button id="clearBtn" class="clear-btn">Clear Fields</button>
+</div>
+
+<h3>Student List</h3>
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Dept</th>
+            <th>Company</th>
+            <th>Salary</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
